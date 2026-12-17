@@ -1,18 +1,483 @@
 [
  {
-  "id": "p1",
-  "name": "Smartphone 6.5in 128GB",
+  "id": "infinix-hot-50",
+  "name": "Infinix Hot 50",
   "category": "phones",
+  "brand": "Infinix",
+  "price": 520000,
+  "stock": 10,
+  "description": "Infinix Hot 50 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Infinix",
+   "Model: Hot 50",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-infinix.svg",
+  "featured": true
+ },
+ {
+  "id": "infinix-hot-50i",
+  "name": "Infinix Hot 50i",
+  "category": "phones",
+  "brand": "Infinix",
+  "price": 430000,
+  "stock": 10,
+  "description": "Infinix Hot 50i smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Infinix",
+   "Model: Hot 50i",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-infinix.svg",
+  "featured": false
+ },
+ {
+  "id": "infinix-note-40",
+  "name": "Infinix Note 40",
+  "category": "phones",
+  "brand": "Infinix",
+  "price": 750000,
+  "stock": 10,
+  "description": "Infinix Note 40 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Infinix",
+   "Model: Note 40",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-infinix.svg",
+  "featured": false
+ },
+ {
+  "id": "infinix-smart-9",
+  "name": "Infinix Smart 9",
+  "category": "phones",
+  "brand": "Infinix",
+  "price": 330000,
+  "stock": 10,
+  "description": "Infinix Smart 9 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Infinix",
+   "Model: Smart 9",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-infinix.svg",
+  "featured": false
+ },
+ {
+  "id": "infinix-zero-40",
+  "name": "Infinix Zero 40",
+  "category": "phones",
+  "brand": "Infinix",
+  "price": 1150000,
+  "stock": 10,
+  "description": "Infinix Zero 40 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Infinix",
+   "Model: Zero 40",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-infinix.svg",
+  "featured": false
+ },
+ {
+  "id": "tecno-spark-30",
+  "name": "Tecno Spark 30",
+  "category": "phones",
+  "brand": "Tecno",
+  "price": 600000,
+  "stock": 10,
+  "description": "Tecno Spark 30 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Tecno",
+   "Model: Spark 30",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-tecno.svg",
+  "featured": true
+ },
+ {
+  "id": "tecno-spark-30c",
+  "name": "Tecno Spark 30C",
+  "category": "phones",
+  "brand": "Tecno",
+  "price": 450000,
+  "stock": 10,
+  "description": "Tecno Spark 30C smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Tecno",
+   "Model: Spark 30C",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-tecno.svg",
+  "featured": false
+ },
+ {
+  "id": "tecno-camon-30",
+  "name": "Tecno Camon 30",
+  "category": "phones",
+  "brand": "Tecno",
+  "price": 980000,
+  "stock": 10,
+  "description": "Tecno Camon 30 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Tecno",
+   "Model: Camon 30",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-tecno.svg",
+  "featured": false
+ },
+ {
+  "id": "tecno-pova-6",
+  "name": "Tecno Pova 6",
+  "category": "phones",
+  "brand": "Tecno",
+  "price": 880000,
+  "stock": 10,
+  "description": "Tecno Pova 6 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Tecno",
+   "Model: Pova 6",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-tecno.svg",
+  "featured": false
+ },
+ {
+  "id": "tecno-phantom-x2",
+  "name": "Tecno Phantom X2",
+  "category": "phones",
+  "brand": "Tecno",
+  "price": 1900000,
+  "stock": 10,
+  "description": "Tecno Phantom X2 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Tecno",
+   "Model: Phantom X2",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-tecno.svg",
+  "featured": false
+ },
+ {
+  "id": "samsung-galaxy-a05",
+  "name": "Samsung Galaxy A05",
+  "category": "phones",
+  "brand": "Samsung",
+  "price": 360000,
+  "stock": 10,
+  "description": "Samsung Galaxy A05 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Samsung",
+   "Model: Galaxy A05",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-samsung.svg",
+  "featured": false
+ },
+ {
+  "id": "samsung-galaxy-a16",
+  "name": "Samsung Galaxy A16",
+  "category": "phones",
+  "brand": "Samsung",
   "price": 650000,
   "stock": 10,
-  "description": "Dual SIM smartphone with a large display, a long-lasting battery and enough storage for photos, apps and mobile money.",
+  "description": "Samsung Galaxy A16 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
   "specs": [
-   "6.5 inch HD+ display",
-   "128GB storage, 4GB RAM",
-   "5000mAh battery",
-   "Dual SIM, 4G"
+   "Brand: Samsung",
+   "Model: Galaxy A16",
+   "Storage and colour: confirm on WhatsApp"
   ],
-  "image": "phone.svg"
+  "image": "phone-samsung.svg",
+  "featured": true
+ },
+ {
+  "id": "samsung-galaxy-a55",
+  "name": "Samsung Galaxy A55",
+  "category": "phones",
+  "brand": "Samsung",
+  "price": 1550000,
+  "stock": 10,
+  "description": "Samsung Galaxy A55 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Samsung",
+   "Model: Galaxy A55",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-samsung.svg",
+  "featured": false
+ },
+ {
+  "id": "samsung-galaxy-s25",
+  "name": "Samsung Galaxy S25",
+  "category": "phones",
+  "brand": "Samsung",
+  "price": 3800000,
+  "stock": 10,
+  "description": "Samsung Galaxy S25 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Samsung",
+   "Model: Galaxy S25",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-samsung.svg",
+  "featured": false
+ },
+ {
+  "id": "samsung-galaxy-z-flip6",
+  "name": "Samsung Galaxy Z Flip6",
+  "category": "phones",
+  "brand": "Samsung",
+  "price": 3900000,
+  "stock": 10,
+  "description": "Samsung Galaxy Z Flip6 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Samsung",
+   "Model: Galaxy Z Flip6",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-samsung.svg",
+  "featured": false
+ },
+ {
+  "id": "itel-a60",
+  "name": "itel A60",
+  "category": "phones",
+  "brand": "itel",
+  "price": 260000,
+  "stock": 10,
+  "description": "itel A60 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: itel",
+   "Model: A60",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-itel.svg",
+  "featured": false
+ },
+ {
+  "id": "itel-a60s",
+  "name": "itel A60s",
+  "category": "phones",
+  "brand": "itel",
+  "price": 290000,
+  "stock": 10,
+  "description": "itel A60s smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: itel",
+   "Model: A60s",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-itel.svg",
+  "featured": false
+ },
+ {
+  "id": "itel-p55",
+  "name": "itel P55",
+  "category": "phones",
+  "brand": "itel",
+  "price": 430000,
+  "stock": 10,
+  "description": "itel P55 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: itel",
+   "Model: P55",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-itel.svg",
+  "featured": false
+ },
+ {
+  "id": "itel-s23",
+  "name": "itel S23",
+  "category": "phones",
+  "brand": "itel",
+  "price": 520000,
+  "stock": 10,
+  "description": "itel S23 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: itel",
+   "Model: S23",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-itel.svg",
+  "featured": false
+ },
+ {
+  "id": "itel-p40",
+  "name": "itel P40",
+  "category": "phones",
+  "brand": "itel",
+  "price": 330000,
+  "stock": 10,
+  "description": "itel P40 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: itel",
+   "Model: P40",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-itel.svg",
+  "featured": false
+ },
+ {
+  "id": "redmi-redmi-a3",
+  "name": "Redmi A3",
+  "category": "phones",
+  "brand": "Redmi",
+  "price": 330000,
+  "stock": 10,
+  "description": "Redmi A3 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Redmi",
+   "Model: Redmi A3",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-redmi.svg",
+  "featured": false
+ },
+ {
+  "id": "redmi-redmi-13c",
+  "name": "Redmi 13C",
+  "category": "phones",
+  "brand": "Redmi",
+  "price": 450000,
+  "stock": 10,
+  "description": "Redmi 13C smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Redmi",
+   "Model: Redmi 13C",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-redmi.svg",
+  "featured": false
+ },
+ {
+  "id": "redmi-redmi-14c",
+  "name": "Redmi 14C",
+  "category": "phones",
+  "brand": "Redmi",
+  "price": 500000,
+  "stock": 10,
+  "description": "Redmi 14C smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Redmi",
+   "Model: Redmi 14C",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-redmi.svg",
+  "featured": false
+ },
+ {
+  "id": "redmi-redmi-note-13",
+  "name": "Redmi Note 13",
+  "category": "phones",
+  "brand": "Redmi",
+  "price": 880000,
+  "stock": 10,
+  "description": "Redmi Note 13 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Redmi",
+   "Model: Redmi Note 13",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-redmi.svg",
+  "featured": false
+ },
+ {
+  "id": "redmi-redmi-note-14",
+  "name": "Redmi Note 14",
+  "category": "phones",
+  "brand": "Redmi",
+  "price": 980000,
+  "stock": 10,
+  "description": "Redmi Note 14 smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Redmi",
+   "Model: Redmi Note 14",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-redmi.svg",
+  "featured": false
+ },
+ {
+  "id": "sony-xperia-10-v",
+  "name": "Sony Xperia 10 V",
+  "category": "phones",
+  "brand": "Sony Xperia",
+  "price": 2100000,
+  "stock": 10,
+  "description": "Sony Xperia 10 V smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Sony Xperia",
+   "Model: Xperia 10 V",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-sony.svg",
+  "featured": false
+ },
+ {
+  "id": "sony-xperia-10-vi",
+  "name": "Sony Xperia 10 VI",
+  "category": "phones",
+  "brand": "Sony Xperia",
+  "price": 2300000,
+  "stock": 10,
+  "description": "Sony Xperia 10 VI smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Sony Xperia",
+   "Model: Xperia 10 VI",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-sony.svg",
+  "featured": false
+ },
+ {
+  "id": "sony-xperia-5-v",
+  "name": "Sony Xperia 5 V",
+  "category": "phones",
+  "brand": "Sony Xperia",
+  "price": 4200000,
+  "stock": 10,
+  "description": "Sony Xperia 5 V smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Sony Xperia",
+   "Model: Xperia 5 V",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-sony.svg",
+  "featured": false
+ },
+ {
+  "id": "sony-xperia-1-v",
+  "name": "Sony Xperia 1 V",
+  "category": "phones",
+  "brand": "Sony Xperia",
+  "price": 5200000,
+  "stock": 10,
+  "description": "Sony Xperia 1 V smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Sony Xperia",
+   "Model: Xperia 1 V",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-sony.svg",
+  "featured": false
+ },
+ {
+  "id": "sony-xperia-1-vi",
+  "name": "Sony Xperia 1 VI",
+  "category": "phones",
+  "brand": "Sony Xperia",
+  "price": 5800000,
+  "stock": 10,
+  "description": "Sony Xperia 1 VI smartphone. Message us on WhatsApp to confirm the storage size and colours in stock before you order.",
+  "specs": [
+   "Brand: Sony Xperia",
+   "Model: Xperia 1 VI",
+   "Storage and colour: confirm on WhatsApp"
+  ],
+  "image": "phone-sony.svg",
+  "featured": false
  },
  {
   "id": "p2",
@@ -27,26 +492,94 @@
    "Overheat and surge protection",
    "Works with most Android phones"
   ],
-  "image": "charger.svg"
+  "image": "charger.svg",
+  "variants": [
+   {
+    "label": "20W",
+    "price": 35000,
+    "image": "charger.svg",
+    "stock": 40,
+    "specs": [
+     "20W fast charging",
+     "USB-C cable, 1 metre",
+     "Overheat and surge protection",
+     "Works with most Android phones"
+    ]
+   },
+   {
+    "label": "33W",
+    "price": 55000,
+    "image": "charger-alt.svg",
+    "stock": 25,
+    "specs": [
+     "33W fast charging",
+     "USB-C cable, 1 metre",
+     "Overheat and surge protection",
+     "Works with most Android phones"
+    ]
+   }
+  ],
+  "brand": "Accessories",
+  "featured": false
  },
  {
   "id": "p3",
-  "name": "Power Bank 20000mAh",
+  "name": "Power Bank",
   "category": "phones",
-  "price": 90000,
+  "price": 55000,
   "stock": 25,
-  "description": "Keeps your phone going through power cuts. Charges most phones four times before it needs a recharge.",
+  "description": "Keeps your phone going through power cuts. Choose the capacity that suits how you use it.",
   "specs": [
    "20000mAh capacity",
    "Two USB ports",
    "LED battery level lights",
    "Charges two devices at once"
   ],
-  "image": "powerbank.svg"
+  "image": "powerbank.svg",
+  "variants": [
+   {
+    "label": "10000mAh",
+    "price": 55000,
+    "image": "powerbank-alt.svg",
+    "stock": 20,
+    "specs": [
+     "10000mAh capacity",
+     "Two USB ports",
+     "LED battery level lights",
+     "Charges a phone about two times"
+    ]
+   },
+   {
+    "label": "20000mAh",
+    "price": 90000,
+    "image": "powerbank.svg",
+    "stock": 25,
+    "specs": [
+     "20000mAh capacity",
+     "Two USB ports",
+     "LED battery level lights",
+     "Charges a phone about four times"
+    ]
+   },
+   {
+    "label": "30000mAh",
+    "price": 130000,
+    "image": "powerbank.svg",
+    "stock": 10,
+    "specs": [
+     "30000mAh capacity",
+     "Two USB ports",
+     "LED battery level lights",
+     "Charges a phone about six times"
+    ]
+   }
+  ],
+  "brand": "Accessories",
+  "featured": true
  },
  {
   "id": "p4",
-  "name": "32in LED Television",
+  "name": "LED Television",
   "category": "electronics",
   "price": 520000,
   "stock": 6,
@@ -57,7 +590,34 @@
    "Built-in speakers",
    "Wall-mount ready"
   ],
-  "image": "tv.svg"
+  "image": "tv.svg",
+  "variants": [
+   {
+    "label": "32 inch",
+    "price": 520000,
+    "image": "tv.svg",
+    "stock": 6,
+    "specs": [
+     "32 inch HD display",
+     "2 HDMI and 1 USB port",
+     "Built-in speakers",
+     "Wall-mount ready"
+    ]
+   },
+   {
+    "label": "43 inch",
+    "price": 780000,
+    "image": "tv-alt.svg",
+    "stock": 4,
+    "specs": [
+     "43 inch Full HD display",
+     "2 HDMI and 2 USB ports",
+     "Built-in speakers",
+     "Wall-mount ready"
+    ]
+   }
+  ],
+  "featured": true
  },
  {
   "id": "p5",
@@ -72,7 +632,34 @@
    "Splash resistant",
    "USB-C charging"
   ],
-  "image": "speaker.svg"
+  "image": "speaker.svg",
+  "variants": [
+   {
+    "label": "Standard",
+    "price": 120000,
+    "image": "speaker.svg",
+    "stock": 15,
+    "specs": [
+     "10 hours playtime",
+     "Bluetooth 5.0",
+     "Splash resistant",
+     "USB-C charging"
+    ]
+   },
+   {
+    "label": "Large with extra bass",
+    "price": 185000,
+    "image": "speaker-alt.svg",
+    "stock": 8,
+    "specs": [
+     "12 hours playtime",
+     "Extra bass",
+     "Bluetooth 5.0",
+     "USB-C charging"
+    ]
+   }
+  ],
+  "featured": false
  },
  {
   "id": "p6",
@@ -87,11 +674,26 @@
    "Built-in microphone",
    "Touch controls"
   ],
-  "image": "earbuds.svg"
+  "image": "earbuds.svg",
+  "variants": [
+   {
+    "label": "White",
+    "price": 85000,
+    "image": "earbuds.svg",
+    "stock": 10
+   },
+   {
+    "label": "Black",
+    "price": 85000,
+    "image": "earbuds-alt.svg",
+    "stock": 10
+   }
+  ],
+  "featured": true
  },
  {
   "id": "p7",
-  "name": "100W Solar Panel",
+  "name": "Solar Panel",
   "category": "solar",
   "price": 280000,
   "stock": 12,
@@ -102,7 +704,34 @@
    "Aluminium frame",
    "25 year output warranty"
   ],
-  "image": "panel.svg"
+  "image": "panel.svg",
+  "variants": [
+   {
+    "label": "100W",
+    "price": 280000,
+    "image": "panel.svg",
+    "stock": 12,
+    "specs": [
+     "100W monocrystalline",
+     "12V system",
+     "Aluminium frame",
+     "25 year output warranty"
+    ]
+   },
+   {
+    "label": "200W",
+    "price": 520000,
+    "image": "panel-alt.svg",
+    "stock": 6,
+    "specs": [
+     "200W monocrystalline",
+     "12V system",
+     "Aluminium frame",
+     "25 year output warranty"
+    ]
+   }
+  ],
+  "featured": true
  },
  {
   "id": "p8",
@@ -117,11 +746,38 @@
    "Wall-mount solar panel",
    "Up to 8 hours of light"
   ],
-  "image": "kit.svg"
+  "image": "kit.svg",
+  "variants": [
+   {
+    "label": "4 bulbs",
+    "price": 220000,
+    "image": "kit.svg",
+    "stock": 14,
+    "specs": [
+     "4 LED bulbs with switches",
+     "Phone charging port",
+     "Wall-mount solar panel",
+     "Up to 8 hours of light"
+    ]
+   },
+   {
+    "label": "6 bulbs",
+    "price": 310000,
+    "image": "kit-alt.svg",
+    "stock": 7,
+    "specs": [
+     "6 LED bulbs with switches",
+     "Phone charging port",
+     "Wall-mount solar panel",
+     "Up to 8 hours of light"
+    ]
+   }
+  ],
+  "featured": true
  },
  {
   "id": "p9",
-  "name": "Solar Charge Controller 30A",
+  "name": "Solar Charge Controller",
   "category": "solar",
   "price": 95000,
   "stock": 18,
@@ -132,6 +788,33 @@
    "LCD display",
    "Overcharge and short-circuit protection"
   ],
-  "image": "controller.svg"
+  "image": "controller.svg",
+  "variants": [
+   {
+    "label": "30A",
+    "price": 95000,
+    "image": "controller.svg",
+    "stock": 18,
+    "specs": [
+     "30A rating",
+     "12V and 24V auto detect",
+     "LCD display",
+     "Overcharge and short-circuit protection"
+    ]
+   },
+   {
+    "label": "60A",
+    "price": 165000,
+    "image": "controller-alt.svg",
+    "stock": 9,
+    "specs": [
+     "60A rating",
+     "12V and 24V auto detect",
+     "LCD display",
+     "Overcharge and short-circuit protection"
+    ]
+   }
+  ],
+  "featured": false
  }
 ]
