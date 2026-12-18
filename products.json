@@ -895,13 +895,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "tv-samsung.svg",
+  "image": "tv-photo.jpg",
   "variants": [
    {
     "label": "32 inch",
     "price": 600000,
     "stock": 10,
-    "image": "tv-samsung.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: Samsung",
      "Screen size: 32 inch",
@@ -912,7 +912,7 @@
     "label": "43 inch",
     "price": 895000,
     "stock": 10,
-    "image": "tv-samsung.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: Samsung",
      "Screen size: 43 inch",
@@ -923,7 +923,7 @@
     "label": "55 inch",
     "price": 1440000,
     "stock": 10,
-    "image": "tv-samsung.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: Samsung",
      "Screen size: 55 inch",
@@ -947,13 +947,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "tv-lg.svg",
+  "image": "tv-photo.jpg",
   "variants": [
    {
     "label": "32 inch",
     "price": 600000,
     "stock": 10,
-    "image": "tv-lg.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: LG",
      "Screen size: 32 inch",
@@ -964,7 +964,7 @@
     "label": "43 inch",
     "price": 895000,
     "stock": 10,
-    "image": "tv-lg.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: LG",
      "Screen size: 43 inch",
@@ -975,7 +975,7 @@
     "label": "55 inch",
     "price": 1440000,
     "stock": 10,
-    "image": "tv-lg.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: LG",
      "Screen size: 55 inch",
@@ -999,13 +999,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "tv-hisense.svg",
+  "image": "tv-photo.jpg",
   "variants": [
    {
     "label": "32 inch",
     "price": 495000,
     "stock": 10,
-    "image": "tv-hisense.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: Hisense",
      "Screen size: 32 inch",
@@ -1016,7 +1016,7 @@
     "label": "43 inch",
     "price": 740000,
     "stock": 10,
-    "image": "tv-hisense.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: Hisense",
      "Screen size: 43 inch",
@@ -1027,7 +1027,7 @@
     "label": "55 inch",
     "price": 1190000,
     "stock": 10,
-    "image": "tv-hisense.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: Hisense",
      "Screen size: 55 inch",
@@ -1051,13 +1051,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "tv-tcl.svg",
+  "image": "tv-photo.jpg",
   "variants": [
    {
     "label": "32 inch",
     "price": 470000,
     "stock": 10,
-    "image": "tv-tcl.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: TCL",
      "Screen size: 32 inch",
@@ -1068,7 +1068,7 @@
     "label": "43 inch",
     "price": 700000,
     "stock": 10,
-    "image": "tv-tcl.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: TCL",
      "Screen size: 43 inch",
@@ -1079,7 +1079,7 @@
     "label": "55 inch",
     "price": 1125000,
     "stock": 10,
-    "image": "tv-tcl.svg",
+    "image": "tv-photo.jpg",
     "specs": [
      "Brand: TCL",
      "Screen size: 55 inch",
@@ -1103,13 +1103,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "speaker-jbl.svg",
+  "image": "speaker-photo.jpg",
   "variants": [
    {
     "label": "Portable",
     "price": 170000,
     "stock": 10,
-    "image": "speaker-jbl.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: JBL",
      "Type: Portable",
@@ -1120,7 +1120,7 @@
     "label": "Large with extra bass",
     "price": 260000,
     "stock": 10,
-    "image": "speaker-jbl.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: JBL",
      "Type: Large with extra bass",
@@ -1144,13 +1144,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "speaker-sony.svg",
+  "image": "speaker-photo.jpg",
   "variants": [
    {
     "label": "Portable",
     "price": 170000,
     "stock": 10,
-    "image": "speaker-sony.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: Sony",
      "Type: Portable",
@@ -1161,7 +1161,7 @@
     "label": "Large with extra bass",
     "price": 260000,
     "stock": 10,
-    "image": "speaker-sony.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: Sony",
      "Type: Large with extra bass",
@@ -1185,13 +1185,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "speaker-oraimo.svg",
+  "image": "speaker-photo.jpg",
   "variants": [
    {
     "label": "Portable",
     "price": 85000,
     "stock": 10,
-    "image": "speaker-oraimo.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: Oraimo",
      "Type: Portable",
@@ -1202,7 +1202,7 @@
     "label": "Large with extra bass",
     "price": 130000,
     "stock": 10,
-    "image": "speaker-oraimo.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: Oraimo",
      "Type: Large with extra bass",
@@ -1226,13 +1226,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "speaker-anker-soundcore.svg",
+  "image": "speaker-photo.jpg",
   "variants": [
    {
     "label": "Portable",
     "price": 145000,
     "stock": 10,
-    "image": "speaker-anker-soundcore.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: Anker Soundcore",
      "Type: Portable",
@@ -1243,7 +1243,7 @@
     "label": "Large with extra bass",
     "price": 220000,
     "stock": 10,
-    "image": "speaker-anker-soundcore.svg",
+    "image": "speaker-photo.jpg",
     "specs": [
      "Brand: Anker Soundcore",
      "Type: Large with extra bass",
@@ -1267,7 +1267,7 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "earbuds-oraimo.svg",
+  "image": "earbuds-photo.jpg",
   "variants": [
    {
     "label": "White",
@@ -1284,7 +1284,7 @@
     "label": "Black",
     "price": 70000,
     "stock": 10,
-    "image": "earbuds-oraimo-alt.svg",
+    "image": "earbuds-photo.jpg",
     "specs": [
      "Brand: Oraimo",
      "Colour: Black",
@@ -1308,7 +1308,7 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "earbuds-samsung.svg",
+  "image": "earbuds-photo.jpg",
   "variants": [
    {
     "label": "White",
@@ -1325,7 +1325,7 @@
     "label": "Black",
     "price": 135000,
     "stock": 10,
-    "image": "earbuds-samsung-alt.svg",
+    "image": "earbuds-photo.jpg",
     "specs": [
      "Brand: Samsung",
      "Colour: Black",
@@ -1349,7 +1349,7 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "earbuds-redmi.svg",
+  "image": "earbuds-photo.jpg",
   "variants": [
    {
     "label": "White",
@@ -1366,7 +1366,7 @@
     "label": "Black",
     "price": 70000,
     "stock": 10,
-    "image": "earbuds-redmi-alt.svg",
+    "image": "earbuds-photo.jpg",
     "specs": [
      "Brand: Redmi",
      "Colour: Black",
@@ -1390,7 +1390,7 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "earbuds-tecno.svg",
+  "image": "earbuds-photo.jpg",
   "variants": [
    {
     "label": "White",
@@ -1407,7 +1407,7 @@
     "label": "Black",
     "price": 65000,
     "stock": 10,
-    "image": "earbuds-tecno-alt.svg",
+    "image": "earbuds-photo.jpg",
     "specs": [
      "Brand: Tecno",
      "Colour: Black",
@@ -1431,13 +1431,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "panel-jinko-solar.svg",
+  "image": "solar-panel-photo.jpg",
   "variants": [
    {
     "label": "100W",
     "price": 295000,
     "stock": 10,
-    "image": "panel-jinko-solar.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Jinko Solar",
      "Power: 100W",
@@ -1448,7 +1448,7 @@
     "label": "200W",
     "price": 545000,
     "stock": 10,
-    "image": "panel-jinko-solar.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Jinko Solar",
      "Power: 200W",
@@ -1472,13 +1472,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "panel-canadian-solar.svg",
+  "image": "solar-panel-photo.jpg",
   "variants": [
    {
     "label": "100W",
     "price": 310000,
     "stock": 10,
-    "image": "panel-canadian-solar.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Canadian Solar",
      "Power: 100W",
@@ -1489,7 +1489,7 @@
     "label": "200W",
     "price": 570000,
     "stock": 10,
-    "image": "panel-canadian-solar.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Canadian Solar",
      "Power: 200W",
@@ -1513,13 +1513,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "panel-trina-solar.svg",
+  "image": "solar-panel-photo.jpg",
   "variants": [
    {
     "label": "100W",
     "price": 295000,
     "stock": 10,
-    "image": "panel-trina-solar.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Trina Solar",
      "Power: 100W",
@@ -1530,7 +1530,7 @@
     "label": "200W",
     "price": 545000,
     "stock": 10,
-    "image": "panel-trina-solar.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Trina Solar",
      "Power: 200W",
@@ -1554,13 +1554,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "panel-longi.svg",
+  "image": "solar-panel-photo.jpg",
   "variants": [
    {
     "label": "100W",
     "price": 295000,
     "stock": 10,
-    "image": "panel-longi.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Longi",
      "Power: 100W",
@@ -1571,7 +1571,7 @@
     "label": "200W",
     "price": 545000,
     "stock": 10,
-    "image": "panel-longi.svg",
+    "image": "solar-panel-photo.jpg",
     "specs": [
      "Brand: Longi",
      "Power: 200W",
@@ -1595,13 +1595,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "kit-sun-king.svg",
+  "image": "solar-kit-photo.jpg",
   "variants": [
    {
     "label": "4 bulbs",
     "price": 220000,
     "stock": 10,
-    "image": "kit-sun-king.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: Sun King",
      "Bulbs: 4 bulbs",
@@ -1612,7 +1612,7 @@
     "label": "6 bulbs",
     "price": 310000,
     "stock": 10,
-    "image": "kit-sun-king.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: Sun King",
      "Bulbs: 6 bulbs",
@@ -1636,13 +1636,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "kit-d-light.svg",
+  "image": "solar-kit-photo.jpg",
   "variants": [
    {
     "label": "4 bulbs",
     "price": 200000,
     "stock": 10,
-    "image": "kit-d-light.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: d.light",
      "Bulbs: 4 bulbs",
@@ -1653,7 +1653,7 @@
     "label": "6 bulbs",
     "price": 280000,
     "stock": 10,
-    "image": "kit-d-light.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: d.light",
      "Bulbs: 6 bulbs",
@@ -1677,13 +1677,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "kit-bboxx.svg",
+  "image": "solar-kit-photo.jpg",
   "variants": [
    {
     "label": "4 bulbs",
     "price": 240000,
     "stock": 10,
-    "image": "kit-bboxx.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: BBOXX",
      "Bulbs: 4 bulbs",
@@ -1694,7 +1694,7 @@
     "label": "6 bulbs",
     "price": 340000,
     "stock": 10,
-    "image": "kit-bboxx.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: BBOXX",
      "Bulbs: 6 bulbs",
@@ -1718,13 +1718,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "kit-fosera.svg",
+  "image": "solar-kit-photo.jpg",
   "variants": [
    {
     "label": "4 bulbs",
     "price": 185000,
     "stock": 10,
-    "image": "kit-fosera.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: Fosera",
      "Bulbs: 4 bulbs",
@@ -1735,7 +1735,7 @@
     "label": "6 bulbs",
     "price": 265000,
     "stock": 10,
-    "image": "kit-fosera.svg",
+    "image": "solar-kit-photo.jpg",
     "specs": [
      "Brand: Fosera",
      "Bulbs: 6 bulbs",
@@ -1759,13 +1759,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "controller-epever.svg",
+  "image": "controller-photo.jpg",
   "variants": [
    {
     "label": "30A",
     "price": 95000,
     "stock": 10,
-    "image": "controller-epever.svg",
+    "image": "controller-photo.jpg",
     "specs": [
      "Brand: Epever",
      "Rating: 30A",
@@ -1800,13 +1800,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "controller-victron-energy.svg",
+  "image": "controller-photo.jpg",
   "variants": [
    {
     "label": "30A",
     "price": 170000,
     "stock": 10,
-    "image": "controller-victron-energy.svg",
+    "image": "controller-photo.jpg",
     "specs": [
      "Brand: Victron Energy",
      "Rating: 30A",
@@ -1841,13 +1841,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "controller-morningstar.svg",
+  "image": "controller-photo.jpg",
   "variants": [
    {
     "label": "30A",
     "price": 150000,
     "stock": 10,
-    "image": "controller-morningstar.svg",
+    "image": "controller-photo.jpg",
     "specs": [
      "Brand: Morningstar",
      "Rating: 30A",
@@ -1882,13 +1882,13 @@
    "Several models available",
    "Confirm details and stock on WhatsApp"
   ],
-  "image": "controller-must-solar.svg",
+  "image": "controller-photo.jpg",
   "variants": [
    {
     "label": "30A",
     "price": 85000,
     "stock": 10,
-    "image": "controller-must-solar.svg",
+    "image": "controller-photo.jpg",
     "specs": [
      "Brand: Must Solar",
      "Rating: 30A",
