@@ -13,7 +13,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-infinix.svg",
-  "featured": true
+  "featured": true,
+  "type": "Smartphones"
  },
  {
   "id": "infinix-hot-50i",
@@ -29,7 +30,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-infinix.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "infinix-note-40",
@@ -45,7 +47,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-infinix.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "infinix-smart-9",
@@ -61,7 +64,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-infinix.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "infinix-zero-40",
@@ -77,7 +81,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-infinix.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "tecno-spark-30",
@@ -93,7 +98,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-tecno.svg",
-  "featured": true
+  "featured": true,
+  "type": "Smartphones"
  },
  {
   "id": "tecno-spark-30c",
@@ -109,7 +115,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-tecno.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "tecno-camon-30",
@@ -125,7 +132,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-tecno.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "tecno-pova-6",
@@ -141,7 +149,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-tecno.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "tecno-phantom-x2",
@@ -157,7 +166,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-tecno.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "samsung-galaxy-a05",
@@ -173,7 +183,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-samsung.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "samsung-galaxy-a16",
@@ -189,7 +200,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-samsung.svg",
-  "featured": true
+  "featured": true,
+  "type": "Smartphones"
  },
  {
   "id": "samsung-galaxy-a55",
@@ -205,7 +217,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-samsung.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "samsung-galaxy-s25",
@@ -221,7 +234,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-samsung.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "samsung-galaxy-z-flip6",
@@ -237,7 +251,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-samsung.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "itel-a60",
@@ -253,7 +268,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-itel.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "itel-a60s",
@@ -269,7 +285,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-itel.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "itel-p55",
@@ -285,7 +302,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-itel.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "itel-s23",
@@ -301,7 +319,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-itel.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "itel-p40",
@@ -317,7 +336,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-itel.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "redmi-redmi-a3",
@@ -333,7 +353,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-redmi.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "redmi-redmi-13c",
@@ -349,7 +370,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-redmi.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "redmi-redmi-14c",
@@ -365,7 +387,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-redmi.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "redmi-redmi-note-13",
@@ -381,7 +404,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-redmi.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "redmi-redmi-note-14",
@@ -397,7 +421,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-redmi.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "sony-xperia-10-v",
@@ -413,7 +438,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-sony.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "sony-xperia-10-vi",
@@ -429,7 +455,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-sony.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "sony-xperia-5-v",
@@ -445,7 +472,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-sony.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "sony-xperia-1-v",
@@ -461,7 +489,8 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-sony.svg",
-  "featured": false
+  "featured": false,
+  "type": "Smartphones"
  },
  {
   "id": "sony-xperia-1-vi",
@@ -477,341 +506,1404 @@
    "Storage and colour: confirm on WhatsApp"
   ],
   "image": "phone-sony.svg",
+  "featured": false,
+  "type": "Smartphones"
+ },
+ {
+  "id": "charger-oraimo",
+  "name": "Oraimo Fast Charger and Cable",
+  "category": "phones",
+  "type": "Chargers",
+  "brand": "Oraimo",
+  "price": 30000,
+  "stock": 10,
+  "description": "Oraimo Fast Charger and Cable. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Oraimo",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "charger-oraimo.svg",
+  "variants": [
+   {
+    "label": "20W",
+    "price": 30000,
+    "stock": 10,
+    "image": "charger-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Power: 20W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "33W",
+    "price": 45000,
+    "stock": 10,
+    "image": "charger-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Power: 33W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
   "featured": false
  },
  {
-  "id": "p2",
-  "name": "Fast Charger and Cable",
+  "id": "charger-anker",
+  "name": "Anker Fast Charger and Cable",
   "category": "phones",
-  "price": 35000,
-  "stock": 40,
-  "description": "20W fast charger with a strong USB-C cable. Charges most phones from empty to half in under an hour.",
+  "type": "Chargers",
+  "brand": "Anker",
+  "price": 45000,
+  "stock": 10,
+  "description": "Anker Fast Charger and Cable. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
   "specs": [
-   "20W fast charging",
-   "USB-C cable, 1 metre",
-   "Overheat and surge protection",
-   "Works with most Android phones"
+   "Brand: Anker",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
   ],
-  "image": "charger.svg",
+  "image": "charger-anker.svg",
+  "variants": [
+   {
+    "label": "20W",
+    "price": 45000,
+    "stock": 10,
+    "image": "charger-anker.svg",
+    "specs": [
+     "Brand: Anker",
+     "Power: 20W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "33W",
+    "price": 70000,
+    "stock": 10,
+    "image": "charger-anker.svg",
+    "specs": [
+     "Brand: Anker",
+     "Power: 33W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "charger-samsung",
+  "name": "Samsung Fast Charger and Cable",
+  "category": "phones",
+  "type": "Chargers",
+  "brand": "Samsung",
+  "price": 40000,
+  "stock": 10,
+  "description": "Samsung Fast Charger and Cable. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Samsung",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "charger-samsung.svg",
+  "variants": [
+   {
+    "label": "20W",
+    "price": 40000,
+    "stock": 10,
+    "image": "charger-samsung.svg",
+    "specs": [
+     "Brand: Samsung",
+     "Power: 20W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "33W",
+    "price": 65000,
+    "stock": 10,
+    "image": "charger-samsung.svg",
+    "specs": [
+     "Brand: Samsung",
+     "Power: 33W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "charger-xiaomi",
+  "name": "Xiaomi Fast Charger and Cable",
+  "category": "phones",
+  "type": "Chargers",
+  "brand": "Xiaomi",
+  "price": 35000,
+  "stock": 10,
+  "description": "Xiaomi Fast Charger and Cable. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Xiaomi",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "charger-xiaomi.svg",
   "variants": [
    {
     "label": "20W",
     "price": 35000,
-    "image": "charger.svg",
-    "stock": 40,
+    "stock": 10,
+    "image": "charger-xiaomi.svg",
     "specs": [
-     "20W fast charging",
-     "USB-C cable, 1 metre",
-     "Overheat and surge protection",
-     "Works with most Android phones"
+     "Brand: Xiaomi",
+     "Power: 20W",
+     "Confirm details and stock on WhatsApp"
     ]
    },
    {
     "label": "33W",
     "price": 55000,
-    "image": "charger-alt.svg",
-    "stock": 25,
+    "stock": 10,
+    "image": "charger-xiaomi.svg",
     "specs": [
-     "33W fast charging",
-     "USB-C cable, 1 metre",
-     "Overheat and surge protection",
-     "Works with most Android phones"
+     "Brand: Xiaomi",
+     "Power: 33W",
+     "Confirm details and stock on WhatsApp"
     ]
    }
   ],
-  "brand": "Accessories",
   "featured": false
  },
  {
-  "id": "p3",
-  "name": "Power Bank",
+  "id": "powerbank-oraimo",
+  "name": "Oraimo Power Bank",
   "category": "phones",
-  "price": 55000,
-  "stock": 25,
-  "description": "Keeps your phone going through power cuts. Choose the capacity that suits how you use it.",
+  "type": "Power banks",
+  "brand": "Oraimo",
+  "price": 45000,
+  "stock": 10,
+  "description": "Oraimo Power Bank. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
   "specs": [
-   "20000mAh capacity",
-   "Two USB ports",
-   "LED battery level lights",
-   "Charges two devices at once"
+   "Brand: Oraimo",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
   ],
-  "image": "powerbank.svg",
+  "image": "powerbank-oraimo.svg",
+  "variants": [
+   {
+    "label": "10000mAh",
+    "price": 45000,
+    "stock": 10,
+    "image": "powerbank-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Capacity: 10000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "20000mAh",
+    "price": 70000,
+    "stock": 10,
+    "image": "powerbank-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Capacity: 20000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "30000mAh",
+    "price": 105000,
+    "stock": 10,
+    "image": "powerbank-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Capacity: 30000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": true
+ },
+ {
+  "id": "powerbank-anker",
+  "name": "Anker Power Bank",
+  "category": "phones",
+  "type": "Power banks",
+  "brand": "Anker",
+  "price": 70000,
+  "stock": 10,
+  "description": "Anker Power Bank. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Anker",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "powerbank-anker.svg",
+  "variants": [
+   {
+    "label": "10000mAh",
+    "price": 70000,
+    "stock": 10,
+    "image": "powerbank-anker.svg",
+    "specs": [
+     "Brand: Anker",
+     "Capacity: 10000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "20000mAh",
+    "price": 115000,
+    "stock": 10,
+    "image": "powerbank-anker.svg",
+    "specs": [
+     "Brand: Anker",
+     "Capacity: 20000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "30000mAh",
+    "price": 170000,
+    "stock": 10,
+    "image": "powerbank-anker.svg",
+    "specs": [
+     "Brand: Anker",
+     "Capacity: 30000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "powerbank-xiaomi",
+  "name": "Xiaomi Power Bank",
+  "category": "phones",
+  "type": "Power banks",
+  "brand": "Xiaomi",
+  "price": 55000,
+  "stock": 10,
+  "description": "Xiaomi Power Bank. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Xiaomi",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "powerbank-xiaomi.svg",
   "variants": [
    {
     "label": "10000mAh",
     "price": 55000,
-    "image": "powerbank-alt.svg",
-    "stock": 20,
+    "stock": 10,
+    "image": "powerbank-xiaomi.svg",
     "specs": [
-     "10000mAh capacity",
-     "Two USB ports",
-     "LED battery level lights",
-     "Charges a phone about two times"
+     "Brand: Xiaomi",
+     "Capacity: 10000mAh",
+     "Confirm details and stock on WhatsApp"
     ]
    },
    {
     "label": "20000mAh",
     "price": 90000,
-    "image": "powerbank.svg",
-    "stock": 25,
+    "stock": 10,
+    "image": "powerbank-xiaomi.svg",
     "specs": [
-     "20000mAh capacity",
-     "Two USB ports",
-     "LED battery level lights",
-     "Charges a phone about four times"
+     "Brand: Xiaomi",
+     "Capacity: 20000mAh",
+     "Confirm details and stock on WhatsApp"
     ]
    },
    {
     "label": "30000mAh",
     "price": 130000,
-    "image": "powerbank.svg",
     "stock": 10,
+    "image": "powerbank-xiaomi.svg",
     "specs": [
-     "30000mAh capacity",
-     "Two USB ports",
-     "LED battery level lights",
-     "Charges a phone about six times"
-    ]
-   }
-  ],
-  "brand": "Accessories",
-  "featured": true
- },
- {
-  "id": "p4",
-  "name": "LED Television",
-  "category": "electronics",
-  "price": 520000,
-  "stock": 6,
-  "description": "Slim LED television with sharp pictures, ready for decoders, game consoles and USB movies.",
-  "specs": [
-   "32 inch HD display",
-   "2 HDMI and 1 USB port",
-   "Built-in speakers",
-   "Wall-mount ready"
-  ],
-  "image": "tv.svg",
-  "variants": [
-   {
-    "label": "32 inch",
-    "price": 520000,
-    "image": "tv.svg",
-    "stock": 6,
-    "specs": [
-     "32 inch HD display",
-     "2 HDMI and 1 USB port",
-     "Built-in speakers",
-     "Wall-mount ready"
-    ]
-   },
-   {
-    "label": "43 inch",
-    "price": 780000,
-    "image": "tv-alt.svg",
-    "stock": 4,
-    "specs": [
-     "43 inch Full HD display",
-     "2 HDMI and 2 USB ports",
-     "Built-in speakers",
-     "Wall-mount ready"
-    ]
-   }
-  ],
-  "featured": true
- },
- {
-  "id": "p5",
-  "name": "Bluetooth Speaker",
-  "category": "electronics",
-  "price": 120000,
-  "stock": 15,
-  "description": "Portable speaker with loud, clear sound for the home, shop or outdoors.",
-  "specs": [
-   "10 hours playtime",
-   "Bluetooth 5.0",
-   "Splash resistant",
-   "USB-C charging"
-  ],
-  "image": "speaker.svg",
-  "variants": [
-   {
-    "label": "Standard",
-    "price": 120000,
-    "image": "speaker.svg",
-    "stock": 15,
-    "specs": [
-     "10 hours playtime",
-     "Bluetooth 5.0",
-     "Splash resistant",
-     "USB-C charging"
-    ]
-   },
-   {
-    "label": "Large with extra bass",
-    "price": 185000,
-    "image": "speaker-alt.svg",
-    "stock": 8,
-    "specs": [
-     "12 hours playtime",
-     "Extra bass",
-     "Bluetooth 5.0",
-     "USB-C charging"
+     "Brand: Xiaomi",
+     "Capacity: 30000mAh",
+     "Confirm details and stock on WhatsApp"
     ]
    }
   ],
   "featured": false
  },
  {
-  "id": "p6",
-  "name": "Wireless Earbuds",
-  "category": "electronics",
-  "price": 85000,
-  "stock": 30,
-  "description": "Comfortable earbuds with a charging case and a built-in microphone for calls.",
+  "id": "powerbank-tecno",
+  "name": "Tecno Power Bank",
+  "category": "phones",
+  "type": "Power banks",
+  "brand": "Tecno",
+  "price": 45000,
+  "stock": 10,
+  "description": "Tecno Power Bank. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
   "specs": [
-   "Bluetooth 5.0",
-   "Up to 20 hours with the case",
-   "Built-in microphone",
-   "Touch controls"
+   "Brand: Tecno",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
   ],
-  "image": "earbuds.svg",
+  "image": "powerbank-tecno.svg",
   "variants": [
    {
-    "label": "White",
-    "price": 85000,
-    "image": "earbuds.svg",
-    "stock": 10
+    "label": "10000mAh",
+    "price": 45000,
+    "stock": 10,
+    "image": "powerbank-tecno.svg",
+    "specs": [
+     "Brand: Tecno",
+     "Capacity: 10000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
    },
    {
-    "label": "Black",
-    "price": 85000,
-    "image": "earbuds-alt.svg",
-    "stock": 10
+    "label": "20000mAh",
+    "price": 75000,
+    "stock": 10,
+    "image": "powerbank-tecno.svg",
+    "specs": [
+     "Brand: Tecno",
+     "Capacity: 20000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "30000mAh",
+    "price": 110000,
+    "stock": 10,
+    "image": "powerbank-tecno.svg",
+    "specs": [
+     "Brand: Tecno",
+     "Capacity: 30000mAh",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "tv-samsung",
+  "name": "Samsung LED Television",
+  "category": "electronics",
+  "type": "Televisions",
+  "brand": "Samsung",
+  "price": 600000,
+  "stock": 10,
+  "description": "Samsung LED Television. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Samsung",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "tv-samsung.svg",
+  "variants": [
+   {
+    "label": "32 inch",
+    "price": 600000,
+    "stock": 10,
+    "image": "tv-samsung.svg",
+    "specs": [
+     "Brand: Samsung",
+     "Screen size: 32 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "43 inch",
+    "price": 895000,
+    "stock": 10,
+    "image": "tv-samsung.svg",
+    "specs": [
+     "Brand: Samsung",
+     "Screen size: 43 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "55 inch",
+    "price": 1440000,
+    "stock": 10,
+    "image": "tv-samsung.svg",
+    "specs": [
+     "Brand: Samsung",
+     "Screen size: 55 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
    }
   ],
   "featured": true
  },
  {
-  "id": "p7",
-  "name": "Solar Panel",
-  "category": "solar",
-  "price": 280000,
-  "stock": 12,
-  "description": "Durable panel for home lighting, phone charging and small appliances, built for strong sunshine.",
+  "id": "tv-lg",
+  "name": "LG LED Television",
+  "category": "electronics",
+  "type": "Televisions",
+  "brand": "LG",
+  "price": 600000,
+  "stock": 10,
+  "description": "LG LED Television. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
   "specs": [
-   "100W monocrystalline",
-   "12V system",
-   "Aluminium frame",
-   "25 year output warranty"
+   "Brand: LG",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
   ],
-  "image": "panel.svg",
+  "image": "tv-lg.svg",
+  "variants": [
+   {
+    "label": "32 inch",
+    "price": 600000,
+    "stock": 10,
+    "image": "tv-lg.svg",
+    "specs": [
+     "Brand: LG",
+     "Screen size: 32 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "43 inch",
+    "price": 895000,
+    "stock": 10,
+    "image": "tv-lg.svg",
+    "specs": [
+     "Brand: LG",
+     "Screen size: 43 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "55 inch",
+    "price": 1440000,
+    "stock": 10,
+    "image": "tv-lg.svg",
+    "specs": [
+     "Brand: LG",
+     "Screen size: 55 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "tv-hisense",
+  "name": "Hisense LED Television",
+  "category": "electronics",
+  "type": "Televisions",
+  "brand": "Hisense",
+  "price": 495000,
+  "stock": 10,
+  "description": "Hisense LED Television. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Hisense",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "tv-hisense.svg",
+  "variants": [
+   {
+    "label": "32 inch",
+    "price": 495000,
+    "stock": 10,
+    "image": "tv-hisense.svg",
+    "specs": [
+     "Brand: Hisense",
+     "Screen size: 32 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "43 inch",
+    "price": 740000,
+    "stock": 10,
+    "image": "tv-hisense.svg",
+    "specs": [
+     "Brand: Hisense",
+     "Screen size: 43 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "55 inch",
+    "price": 1190000,
+    "stock": 10,
+    "image": "tv-hisense.svg",
+    "specs": [
+     "Brand: Hisense",
+     "Screen size: 55 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "tv-tcl",
+  "name": "TCL LED Television",
+  "category": "electronics",
+  "type": "Televisions",
+  "brand": "TCL",
+  "price": 470000,
+  "stock": 10,
+  "description": "TCL LED Television. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: TCL",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "tv-tcl.svg",
+  "variants": [
+   {
+    "label": "32 inch",
+    "price": 470000,
+    "stock": 10,
+    "image": "tv-tcl.svg",
+    "specs": [
+     "Brand: TCL",
+     "Screen size: 32 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "43 inch",
+    "price": 700000,
+    "stock": 10,
+    "image": "tv-tcl.svg",
+    "specs": [
+     "Brand: TCL",
+     "Screen size: 43 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "55 inch",
+    "price": 1125000,
+    "stock": 10,
+    "image": "tv-tcl.svg",
+    "specs": [
+     "Brand: TCL",
+     "Screen size: 55 inch",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "speaker-jbl",
+  "name": "JBL Bluetooth Speaker",
+  "category": "electronics",
+  "type": "Speakers",
+  "brand": "JBL",
+  "price": 170000,
+  "stock": 10,
+  "description": "JBL Bluetooth Speaker. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: JBL",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "speaker-jbl.svg",
+  "variants": [
+   {
+    "label": "Portable",
+    "price": 170000,
+    "stock": 10,
+    "image": "speaker-jbl.svg",
+    "specs": [
+     "Brand: JBL",
+     "Type: Portable",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Large with extra bass",
+    "price": 260000,
+    "stock": 10,
+    "image": "speaker-jbl.svg",
+    "specs": [
+     "Brand: JBL",
+     "Type: Large with extra bass",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "speaker-sony",
+  "name": "Sony Bluetooth Speaker",
+  "category": "electronics",
+  "type": "Speakers",
+  "brand": "Sony",
+  "price": 170000,
+  "stock": 10,
+  "description": "Sony Bluetooth Speaker. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Sony",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "speaker-sony.svg",
+  "variants": [
+   {
+    "label": "Portable",
+    "price": 170000,
+    "stock": 10,
+    "image": "speaker-sony.svg",
+    "specs": [
+     "Brand: Sony",
+     "Type: Portable",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Large with extra bass",
+    "price": 260000,
+    "stock": 10,
+    "image": "speaker-sony.svg",
+    "specs": [
+     "Brand: Sony",
+     "Type: Large with extra bass",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "speaker-oraimo",
+  "name": "Oraimo Bluetooth Speaker",
+  "category": "electronics",
+  "type": "Speakers",
+  "brand": "Oraimo",
+  "price": 85000,
+  "stock": 10,
+  "description": "Oraimo Bluetooth Speaker. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Oraimo",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "speaker-oraimo.svg",
+  "variants": [
+   {
+    "label": "Portable",
+    "price": 85000,
+    "stock": 10,
+    "image": "speaker-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Type: Portable",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Large with extra bass",
+    "price": 130000,
+    "stock": 10,
+    "image": "speaker-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Type: Large with extra bass",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "speaker-anker-soundcore",
+  "name": "Anker Soundcore Bluetooth Speaker",
+  "category": "electronics",
+  "type": "Speakers",
+  "brand": "Anker Soundcore",
+  "price": 145000,
+  "stock": 10,
+  "description": "Anker Soundcore Bluetooth Speaker. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Anker Soundcore",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "speaker-anker-soundcore.svg",
+  "variants": [
+   {
+    "label": "Portable",
+    "price": 145000,
+    "stock": 10,
+    "image": "speaker-anker-soundcore.svg",
+    "specs": [
+     "Brand: Anker Soundcore",
+     "Type: Portable",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Large with extra bass",
+    "price": 220000,
+    "stock": 10,
+    "image": "speaker-anker-soundcore.svg",
+    "specs": [
+     "Brand: Anker Soundcore",
+     "Type: Large with extra bass",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "earbuds-oraimo",
+  "name": "Oraimo Wireless Earbuds",
+  "category": "electronics",
+  "type": "Earbuds",
+  "brand": "Oraimo",
+  "price": 70000,
+  "stock": 10,
+  "description": "Oraimo Wireless Earbuds. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Oraimo",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "earbuds-oraimo.svg",
+  "variants": [
+   {
+    "label": "White",
+    "price": 70000,
+    "stock": 10,
+    "image": "earbuds-oraimo.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Colour: White",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Black",
+    "price": 70000,
+    "stock": 10,
+    "image": "earbuds-oraimo-alt.svg",
+    "specs": [
+     "Brand: Oraimo",
+     "Colour: Black",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": true
+ },
+ {
+  "id": "earbuds-samsung",
+  "name": "Samsung Wireless Earbuds",
+  "category": "electronics",
+  "type": "Earbuds",
+  "brand": "Samsung",
+  "price": 135000,
+  "stock": 10,
+  "description": "Samsung Wireless Earbuds. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Samsung",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "earbuds-samsung.svg",
+  "variants": [
+   {
+    "label": "White",
+    "price": 135000,
+    "stock": 10,
+    "image": "earbuds-samsung.svg",
+    "specs": [
+     "Brand: Samsung",
+     "Colour: White",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Black",
+    "price": 135000,
+    "stock": 10,
+    "image": "earbuds-samsung-alt.svg",
+    "specs": [
+     "Brand: Samsung",
+     "Colour: Black",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "earbuds-redmi",
+  "name": "Redmi Wireless Earbuds",
+  "category": "electronics",
+  "type": "Earbuds",
+  "brand": "Redmi",
+  "price": 70000,
+  "stock": 10,
+  "description": "Redmi Wireless Earbuds. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Redmi",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "earbuds-redmi.svg",
+  "variants": [
+   {
+    "label": "White",
+    "price": 70000,
+    "stock": 10,
+    "image": "earbuds-redmi.svg",
+    "specs": [
+     "Brand: Redmi",
+     "Colour: White",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Black",
+    "price": 70000,
+    "stock": 10,
+    "image": "earbuds-redmi-alt.svg",
+    "specs": [
+     "Brand: Redmi",
+     "Colour: Black",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "earbuds-tecno",
+  "name": "Tecno Wireless Earbuds",
+  "category": "electronics",
+  "type": "Earbuds",
+  "brand": "Tecno",
+  "price": 65000,
+  "stock": 10,
+  "description": "Tecno Wireless Earbuds. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Tecno",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "earbuds-tecno.svg",
+  "variants": [
+   {
+    "label": "White",
+    "price": 65000,
+    "stock": 10,
+    "image": "earbuds-tecno.svg",
+    "specs": [
+     "Brand: Tecno",
+     "Colour: White",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "Black",
+    "price": 65000,
+    "stock": 10,
+    "image": "earbuds-tecno-alt.svg",
+    "specs": [
+     "Brand: Tecno",
+     "Colour: Black",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "panel-jinko-solar",
+  "name": "Jinko Solar Panel",
+  "category": "solar",
+  "type": "Solar panels",
+  "brand": "Jinko Solar",
+  "price": 295000,
+  "stock": 10,
+  "description": "Jinko Solar Panel. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Jinko Solar",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "panel-jinko-solar.svg",
   "variants": [
    {
     "label": "100W",
-    "price": 280000,
-    "image": "panel.svg",
-    "stock": 12,
+    "price": 295000,
+    "stock": 10,
+    "image": "panel-jinko-solar.svg",
     "specs": [
-     "100W monocrystalline",
-     "12V system",
-     "Aluminium frame",
-     "25 year output warranty"
+     "Brand: Jinko Solar",
+     "Power: 100W",
+     "Confirm details and stock on WhatsApp"
     ]
    },
    {
     "label": "200W",
-    "price": 520000,
-    "image": "panel-alt.svg",
-    "stock": 6,
+    "price": 545000,
+    "stock": 10,
+    "image": "panel-jinko-solar.svg",
     "specs": [
-     "200W monocrystalline",
-     "12V system",
-     "Aluminium frame",
-     "25 year output warranty"
+     "Brand: Jinko Solar",
+     "Power: 200W",
+     "Confirm details and stock on WhatsApp"
     ]
    }
   ],
   "featured": true
  },
  {
-  "id": "p8",
-  "name": "Solar Lighting Kit",
+  "id": "panel-canadian-solar",
+  "name": "Canadian Solar Panel",
   "category": "solar",
-  "price": 220000,
-  "stock": 14,
-  "description": "Complete starter kit: bright LED bulbs, a small panel and a phone charging port. No electricity bill.",
+  "type": "Solar panels",
+  "brand": "Canadian Solar",
+  "price": 310000,
+  "stock": 10,
+  "description": "Canadian Solar Panel. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
   "specs": [
-   "4 LED bulbs with switches",
-   "Phone charging port",
-   "Wall-mount solar panel",
-   "Up to 8 hours of light"
+   "Brand: Canadian Solar",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
   ],
-  "image": "kit.svg",
+  "image": "panel-canadian-solar.svg",
+  "variants": [
+   {
+    "label": "100W",
+    "price": 310000,
+    "stock": 10,
+    "image": "panel-canadian-solar.svg",
+    "specs": [
+     "Brand: Canadian Solar",
+     "Power: 100W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "200W",
+    "price": 570000,
+    "stock": 10,
+    "image": "panel-canadian-solar.svg",
+    "specs": [
+     "Brand: Canadian Solar",
+     "Power: 200W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "panel-trina-solar",
+  "name": "Trina Solar Panel",
+  "category": "solar",
+  "type": "Solar panels",
+  "brand": "Trina Solar",
+  "price": 295000,
+  "stock": 10,
+  "description": "Trina Solar Panel. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Trina Solar",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "panel-trina-solar.svg",
+  "variants": [
+   {
+    "label": "100W",
+    "price": 295000,
+    "stock": 10,
+    "image": "panel-trina-solar.svg",
+    "specs": [
+     "Brand: Trina Solar",
+     "Power: 100W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "200W",
+    "price": 545000,
+    "stock": 10,
+    "image": "panel-trina-solar.svg",
+    "specs": [
+     "Brand: Trina Solar",
+     "Power: 200W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "panel-longi",
+  "name": "Longi Solar Panel",
+  "category": "solar",
+  "type": "Solar panels",
+  "brand": "Longi",
+  "price": 295000,
+  "stock": 10,
+  "description": "Longi Solar Panel. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Longi",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "panel-longi.svg",
+  "variants": [
+   {
+    "label": "100W",
+    "price": 295000,
+    "stock": 10,
+    "image": "panel-longi.svg",
+    "specs": [
+     "Brand: Longi",
+     "Power: 100W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "200W",
+    "price": 545000,
+    "stock": 10,
+    "image": "panel-longi.svg",
+    "specs": [
+     "Brand: Longi",
+     "Power: 200W",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "kit-sun-king",
+  "name": "Sun King Solar Lighting Kit",
+  "category": "solar",
+  "type": "Lighting kits",
+  "brand": "Sun King",
+  "price": 220000,
+  "stock": 10,
+  "description": "Sun King Solar Lighting Kit. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Sun King",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "kit-sun-king.svg",
   "variants": [
    {
     "label": "4 bulbs",
     "price": 220000,
-    "image": "kit.svg",
-    "stock": 14,
+    "stock": 10,
+    "image": "kit-sun-king.svg",
     "specs": [
-     "4 LED bulbs with switches",
-     "Phone charging port",
-     "Wall-mount solar panel",
-     "Up to 8 hours of light"
+     "Brand: Sun King",
+     "Bulbs: 4 bulbs",
+     "Confirm details and stock on WhatsApp"
     ]
    },
    {
     "label": "6 bulbs",
     "price": 310000,
-    "image": "kit-alt.svg",
-    "stock": 7,
+    "stock": 10,
+    "image": "kit-sun-king.svg",
     "specs": [
-     "6 LED bulbs with switches",
-     "Phone charging port",
-     "Wall-mount solar panel",
-     "Up to 8 hours of light"
+     "Brand: Sun King",
+     "Bulbs: 6 bulbs",
+     "Confirm details and stock on WhatsApp"
     ]
    }
   ],
   "featured": true
  },
  {
-  "id": "p9",
-  "name": "Solar Charge Controller",
+  "id": "kit-d-light",
+  "name": "d.light Solar Lighting Kit",
   "category": "solar",
-  "price": 95000,
-  "stock": 18,
-  "description": "Protects your battery and regulates charging from the panel, so your system lasts longer.",
+  "type": "Lighting kits",
+  "brand": "d.light",
+  "price": 200000,
+  "stock": 10,
+  "description": "d.light Solar Lighting Kit. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
   "specs": [
-   "30A rating",
-   "12V and 24V auto detect",
-   "LCD display",
-   "Overcharge and short-circuit protection"
+   "Brand: d.light",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
   ],
-  "image": "controller.svg",
+  "image": "kit-d-light.svg",
+  "variants": [
+   {
+    "label": "4 bulbs",
+    "price": 200000,
+    "stock": 10,
+    "image": "kit-d-light.svg",
+    "specs": [
+     "Brand: d.light",
+     "Bulbs: 4 bulbs",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "6 bulbs",
+    "price": 280000,
+    "stock": 10,
+    "image": "kit-d-light.svg",
+    "specs": [
+     "Brand: d.light",
+     "Bulbs: 6 bulbs",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "kit-bboxx",
+  "name": "BBOXX Solar Lighting Kit",
+  "category": "solar",
+  "type": "Lighting kits",
+  "brand": "BBOXX",
+  "price": 240000,
+  "stock": 10,
+  "description": "BBOXX Solar Lighting Kit. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: BBOXX",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "kit-bboxx.svg",
+  "variants": [
+   {
+    "label": "4 bulbs",
+    "price": 240000,
+    "stock": 10,
+    "image": "kit-bboxx.svg",
+    "specs": [
+     "Brand: BBOXX",
+     "Bulbs: 4 bulbs",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "6 bulbs",
+    "price": 340000,
+    "stock": 10,
+    "image": "kit-bboxx.svg",
+    "specs": [
+     "Brand: BBOXX",
+     "Bulbs: 6 bulbs",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "kit-fosera",
+  "name": "Fosera Solar Lighting Kit",
+  "category": "solar",
+  "type": "Lighting kits",
+  "brand": "Fosera",
+  "price": 185000,
+  "stock": 10,
+  "description": "Fosera Solar Lighting Kit. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Fosera",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "kit-fosera.svg",
+  "variants": [
+   {
+    "label": "4 bulbs",
+    "price": 185000,
+    "stock": 10,
+    "image": "kit-fosera.svg",
+    "specs": [
+     "Brand: Fosera",
+     "Bulbs: 4 bulbs",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "6 bulbs",
+    "price": 265000,
+    "stock": 10,
+    "image": "kit-fosera.svg",
+    "specs": [
+     "Brand: Fosera",
+     "Bulbs: 6 bulbs",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "controller-epever",
+  "name": "Epever Solar Charge Controller",
+  "category": "solar",
+  "type": "Charge controllers",
+  "brand": "Epever",
+  "price": 95000,
+  "stock": 10,
+  "description": "Epever Solar Charge Controller. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Epever",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "controller-epever.svg",
   "variants": [
    {
     "label": "30A",
     "price": 95000,
-    "image": "controller.svg",
-    "stock": 18,
+    "stock": 10,
+    "image": "controller-epever.svg",
     "specs": [
-     "30A rating",
-     "12V and 24V auto detect",
-     "LCD display",
-     "Overcharge and short-circuit protection"
+     "Brand: Epever",
+     "Rating: 30A",
+     "Confirm details and stock on WhatsApp"
     ]
    },
    {
     "label": "60A",
     "price": 165000,
-    "image": "controller-alt.svg",
-    "stock": 9,
+    "stock": 10,
+    "image": "controller-epever.svg",
     "specs": [
-     "60A rating",
-     "12V and 24V auto detect",
-     "LCD display",
-     "Overcharge and short-circuit protection"
+     "Brand: Epever",
+     "Rating: 60A",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "controller-victron-energy",
+  "name": "Victron Energy Solar Charge Controller",
+  "category": "solar",
+  "type": "Charge controllers",
+  "brand": "Victron Energy",
+  "price": 170000,
+  "stock": 10,
+  "description": "Victron Energy Solar Charge Controller. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Victron Energy",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "controller-victron-energy.svg",
+  "variants": [
+   {
+    "label": "30A",
+    "price": 170000,
+    "stock": 10,
+    "image": "controller-victron-energy.svg",
+    "specs": [
+     "Brand: Victron Energy",
+     "Rating: 30A",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "60A",
+    "price": 295000,
+    "stock": 10,
+    "image": "controller-victron-energy.svg",
+    "specs": [
+     "Brand: Victron Energy",
+     "Rating: 60A",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "controller-morningstar",
+  "name": "Morningstar Solar Charge Controller",
+  "category": "solar",
+  "type": "Charge controllers",
+  "brand": "Morningstar",
+  "price": 150000,
+  "stock": 10,
+  "description": "Morningstar Solar Charge Controller. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Morningstar",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "controller-morningstar.svg",
+  "variants": [
+   {
+    "label": "30A",
+    "price": 150000,
+    "stock": 10,
+    "image": "controller-morningstar.svg",
+    "specs": [
+     "Brand: Morningstar",
+     "Rating: 30A",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "60A",
+    "price": 265000,
+    "stock": 10,
+    "image": "controller-morningstar.svg",
+    "specs": [
+     "Brand: Morningstar",
+     "Rating: 60A",
+     "Confirm details and stock on WhatsApp"
+    ]
+   }
+  ],
+  "featured": false
+ },
+ {
+  "id": "controller-must-solar",
+  "name": "Must Solar Charge Controller",
+  "category": "solar",
+  "type": "Charge controllers",
+  "brand": "Must Solar",
+  "price": 85000,
+  "stock": 10,
+  "description": "Must Solar Charge Controller. Choose the model that suits you, and message us on WhatsApp to confirm what is in stock.",
+  "specs": [
+   "Brand: Must Solar",
+   "Several models available",
+   "Confirm details and stock on WhatsApp"
+  ],
+  "image": "controller-must-solar.svg",
+  "variants": [
+   {
+    "label": "30A",
+    "price": 85000,
+    "stock": 10,
+    "image": "controller-must-solar.svg",
+    "specs": [
+     "Brand: Must Solar",
+     "Rating: 30A",
+     "Confirm details and stock on WhatsApp"
+    ]
+   },
+   {
+    "label": "60A",
+    "price": 150000,
+    "stock": 10,
+    "image": "controller-must-solar.svg",
+    "specs": [
+     "Brand: Must Solar",
+     "Rating: 60A",
+     "Confirm details and stock on WhatsApp"
     ]
    }
   ],
