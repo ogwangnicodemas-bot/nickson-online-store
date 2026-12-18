@@ -1,6 +1,6 @@
 /* ===== EDIT THIS BLOCK FIRST ===== */
 const SITE={name:"Nickson Online Store",tagline:"Phones, electronics and solar power, delivered across Uganda",
-phone:"0792 335 280",whatsapp:"256792335280",email:"ogwangnicodemas@gmail.com",address:"",hours:"",
+phone:"0792 335 280",whatsapp:"256792335280",email:"ogwangnicodemas@gmail.com",address:"Kampala, Uganda",hours:"Monday to Saturday, 8am–6pm",
 momo:"0700 421 216 (Nicodemas Ogwang)",payLink:"",facebook:"",instagram:"",videoId:""};
 /* ================================== */
 const CATS={phones:"Phones & Accessories",electronics:"Electronics",solar:"Solar Products"};
